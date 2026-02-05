@@ -1,0 +1,163 @@
+Privacy Policy
+
+Last Updated: December 7, 2025.
+
+This Privacy Policy ("Policy") explains the information collection, use, and sharing practices of Popup Blocker ("we," "us," and "our").
+
+Unless otherwise stated, this Policy describes and governs the information collection, use, and sharing practices of Popup Blocker with respect to your use of our Chrome extension ("Services").
+
+Before you use or submit any information through or in connection with the Services, please carefully review this Privacy Policy. By using any part of the Services, you understand that your information will be collected, used, and disclosed as outlined in this Privacy Policy.
+
+If you do not agree to this privacy policy, please do not use our Services.
+
+Our Principles
+
+Popup Blocker has designed this policy to be consistent with the following principles:
+
+Privacy policies should be human readable and easy to find.
+
+Data collection, storage, and processing should be simplified as much as possible to enhance security, ensure consistency, and make the practices easy for users to understand.
+
+Data practices should meet the reasonable expectations of users.
+
+Information We Collect
+
+We do not collect, store, or transmit any personal data, browsing information, or usage analytics. The extension operates entirely locally within your browser.
+
+Information You Provide Directly to Us
+
+We do not collect any information that you provide directly to us. The extension does not require user accounts, registration, or any personal information to function.
+
+Information that Is Automatically Collected
+
+Device/Usage Information
+
+We do not automatically collect any device or usage information. The extension does not track your browsing behavior, collect IP addresses, location information, device identifiers, or any other device or usage data.
+
+Cookies and Other Tracking Technologies
+
+We do not use cookies, web beacons, tracking pixels, or any other tracking technologies. The extension does not place any cookies on your device or track your activity in any way.
+
+Information from Third Parties
+
+We do not collect information from third parties. The extension does not integrate with any third-party services, analytics providers, or data collection services.
+
+Local Data Storage
+
+The extension stores your settings locally in your browser using Chrome's storage API. This includes only your extension preferences (such as which blocking features are enabled or disabled). This data is stored locally on your device or synced across your Chrome browsers if you have Chrome sync enabled. This data is not transmitted to any external servers and is used solely to remember your preferences between browser sessions. You can clear this data at any time by uninstalling the extension or clearing your browser's extension data.
+
+How We Use Your Information
+
+Since we do not collect any personal information, there is no information to use. The extension operates entirely locally within your browser to block popups and redirects. The only data stored is your local settings preferences, which are used solely to maintain your blocking preferences between browser sessions.
+
+Please note that we do not combine information from any sources, as we do not collect any information.
+
+We do not aggregate or de-identify any information, as we do not collect any information.
+
+When We Disclose Your Information
+
+We do not disclose or share any information because we do not collect any information. All processing happens locally on your device.
+
+Service Providers.
+
+We do not use any service providers that process user data, as we do not collect any user data.
+
+Legal Compliance and Protection of Popup Blocker and Others.
+
+We may be required to disclose information if required to do so by law or on a good faith belief that such disclosure is reasonably necessary or appropriate for any of the following reasons: (a) to comply with legal process; (b) to enforce or apply our Terms of Use and this Privacy Policy, or other contracts with you, including investigation of potential violations thereof; (c) to respond to your requests for customer service; and/or (d) to protect the rights, property, or personal safety of Popup Blocker, our agents and affiliates, our users, and the public. However, since we do not collect any information, there would be no information to disclose in such circumstances.
+
+Business Transfers.
+
+As we continue to develop our business, we may engage in certain business transactions, such as the transfer or sale of our assets. However, since we do not collect any user information, there would be no customer information to transfer in such transactions.
+
+Affiliated Companies.
+
+We do not have affiliated companies, and we do not disclose information to any companies, as we do not collect any information.
+
+Consent.
+
+We do not disclose information to third parties, as we do not collect any information.
+
+Aggregate/De-identified Information.
+
+We do not disclose aggregate or de-identified data, as we do not collect any data.
+
+Legal Basis for Processing Personal Data
+
+The laws in some jurisdictions require companies to tell you about the legal ground they rely on to use or disclose information that can be directly linked to or used to identify you. Since we do not collect, use, or disclose any personal information, there is no legal basis needed for processing, as no processing occurs.
+
+Online Analytics
+
+We do not use any third-party web analytics services (such as Google Analytics) on our extension. We do not collect or analyze any usage information, and we do not use any analytics technologies.
+
+Your Choices and Data Subject Rights
+
+You have various rights with respect to the collection and use of your information through the Services. Since we do not collect any information, most of these rights are not applicable. However, you have the following choices:
+
+Email Unsubscribe
+
+The extension does not send marketing emails or newsletters. If you receive any emails claiming to be from Popup Blocker, please contact us at shooteralex7@gmail.com to verify their authenticity.
+
+Account Preferences
+
+The extension does not require user accounts or registration. There are no account settings to manage.
+
+EU Data Subject Rights
+
+Individuals in the European Economic Area ("EEA") and other jurisdictions have certain legal rights (subject to applicable exceptions and limitations) to obtain confirmation of whether we hold certain information about them, to access such information, and to obtain its correction or deletion in appropriate circumstances. Since we do not collect any information, we can confirm that we do not hold any information about you. You may have the right to object to our handling of your information, restrict our processing of your information, and to withdraw any consent you have provided. To exercise these rights, please email us at shooteralex7@gmail.com with the nature of your request. You also have the right to go directly to the relevant supervisory or legal authority, but we encourage you to contact us so that we may resolve your concerns directly as best and as promptly as we can.
+
+International Transfers
+
+We do not transfer any information internationally, as we do not collect any information. All processing happens locally on your device.
+
+Security Measures
+
+We have implemented technical, physical, and organizational security measures to protect the extension itself. However, since we do not collect or store any user information, there is no user information to secure. The only data stored is your local extension settings, which are stored securely by Chrome's built-in storage API on your device.
+
+Children
+
+The Services are intended for users over the age of 18 and are not directed at children under the age of 13. Since we do not collect any personal information from anyone, we do not collect personal information from children under the age of 13, or personal data from children under the age of 16.
+
+Data Retention
+
+We do not retain any information, as we do not collect any information. The only data stored is your local extension settings, which persist until you uninstall the extension or clear your browser's extension data.
+
+Third-Party Links and Services
+
+The extension does not contain links to third-party websites, third-party plug-ins, or other services. The extension operates entirely independently and does not integrate with any third-party services.
+
+Extension Permissions
+
+The extension requires the following Chrome permissions to function properly:
+
+1. "tabs" Permission
+Purpose: To detect and block unwanted popup windows and tabs.
+Usage: The extension monitors when new tabs or windows are created to prevent popups from opening. It does not access tab content or browsing history.
+
+2. "storage" Permission
+Purpose: To save your extension settings locally.
+Usage: Stores your blocking preferences (which features are enabled/disabled) so they persist between browser sessions. This data is stored locally and is not transmitted externally.
+
+3. "webNavigation" Permission
+Purpose: To intercept and block redirect attempts before they occur.
+Usage: Monitors navigation events to detect and prevent unwanted redirects to advertising or tracking URLs. This monitoring happens locally and no navigation data is collected or transmitted.
+
+4. "declarativeNetRequest" Permission
+Purpose: To block network requests to known popup and redirect URLs.
+Usage: Uses Chrome's declarative network request API to block suspicious URLs at the network level, preventing popups and redirects before they load. This blocking happens locally and no request data is collected or transmitted.
+
+5. "host_permissions" (All URLs)
+Purpose: To allow the extension to work on all websites you visit.
+Usage: Required for content scripts to run on web pages and for the webNavigation API to monitor navigation events. The extension does not access or read page content beyond what is necessary to block popups. No page content is collected or transmitted.
+
+Content Scripts
+
+The extension injects content scripts into web pages to intercept popup attempts (window.open calls), block redirect attempts (location changes, history API), and monitor and remove suspicious iframes and meta refresh tags. These scripts run locally in your browser and do not transmit any data externally.
+
+Changes to this Privacy Policy
+
+We will continue to evaluate this Privacy Policy as we update and expand our Services, and we may make changes to the Privacy Policy accordingly. We will post any changes here and revise the date last updated above. We encourage you to check this page periodically for updates to stay informed on how we collect, use and share your information. If we make material changes to this Privacy Policy, we will provide you with notice as required by law.
+
+Questions About this Privacy Policy
+
+If you have any questions about this Privacy Policy or our privacy practices, you can contact us at: shooteralex7@gmail.com.

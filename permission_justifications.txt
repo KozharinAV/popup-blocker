@@ -1,0 +1,21 @@
+tabs justification
+
+This extension monitors newly created tabs and windows to detect and block popup attempts. It uses chrome.tabs.onCreated to identify suspicious tabs created programmatically (detected via openerTabId), removes them when they match popup patterns using chrome.tabs.remove, and redirects blocked navigation attempts to about:blank using chrome.tabs.update. The extension also uses chrome.tabs.query to inspect tabs in newly created windows, chrome.tabs.sendMessage to communicate with content scripts for iframe blocking, and chrome.tabs.create to display a welcome page on first installation.
+
+storage justification
+
+The extension stores user preferences using chrome.storage.local and chrome.storage.sync to persist settings across browser sessions. This includes the active/inactive state and individual blocking options (preventNewTabs, preventNewWindows, preventWindowOpen, blockRedirects, blockAdNavigation, blockIframeRedirects). Settings are stored in both local and sync storage to ensure availability across devices when Chrome sync is enabled, allowing users to configure which types of popups to block and maintain their preferences.
+
+webNavigation justification
+
+The extension uses chrome.webNavigation.onBeforeNavigate to intercept navigation events before they complete. This is essential for blocking redirects and ad navigation attempts in real-time at the network level. The extension monitors main frame navigations (frameId === 0) to prevent unwanted page redirects and ad navigation, redirecting blocked attempts to about:blank. It also monitors subframe navigations (frameId !== 0) to detect and block iframe redirects by sending cancellation messages to content scripts. This prevents unwanted page navigations and iframe redirects that would otherwise load before the extension can block them.
+
+declarativeNetRequest justification
+
+The extension uses chrome.declarativeNetRequest.updateDynamicRules to create and manage dynamic network rules that block HTTP requests matching popup and redirect URL patterns. The rules block main_frame and sub_frame requests containing patterns such as "redirect", "adclick", "adservice", "doubleclick", and "affiliate" in the URL. These rules are conditionally enabled based on user settings (blockRedirects and blockAdNavigation) and provide efficient, low-level blocking of suspicious navigation requests at the network layer before they can load.
+
+Host permission justification
+
+The extension requires access to all websites ("<all_urls>") because popups and redirects can originate from any domain. Content scripts must run on all pages (declared with matches: ["<all_urls>"] and run_at: "document_start") to intercept popup-creating JavaScript APIs (window.open, location, history, fetch) before they execute. The webNavigation API needs to monitor navigation events across all sites to detect redirect attempts regardless of source domain. DeclarativeNetRequest rules must apply globally to block redirect attempts from any website. Additionally, web_accessible_resources (pageBridge.js) must be accessible from all pages to enable page context script injection for API interception.
+
+

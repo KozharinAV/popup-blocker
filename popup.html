@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+        content="Use the Popup Blocker Chrome extension to block popups in the browser — the easiest and most effective way to block ads and popups." />
+  <title>Popup Blocker</title>
+  <link rel="stylesheet"
+        href="styles.css" />
+</head>
+
+<body>
+  <main class="popup">
+    <header class="popup__header">
+      <div class="header-row">
+        <h1>Popup Blocker</h1>
+        <span id="statusIndicator"
+              class="status status--inactive">Inactive</span>
+      </div>
+      <p class="subtitle">Real-time protection against unwanted windows</p>
+    </header>
+
+    <section class="stats"
+             id="statsSection">
+      <span>Blocked today:</span>
+      <strong id="blockedCount">0</strong>
+      <button id="resetStats"
+              class="link-button">Reset</button>
+    </section>
+
+    <section class="current-site"
+             id="currentSiteSection"
+             style="display: none;">
+      <div class="site-row">
+        <span id="currentSiteName">Current page</span>
+        <button id="toggleWhitelist"
+                class="link-button">Allow popups</button>
+      </div>
+    </section>
+
+    <section class="toggles">
+      <h2>Settings</h2>
+      <ul>
+        <li>
+          <div class="toggle-row">
+            <div>
+              <span class="toggle-title">Prevent new tabs</span>
+              <small>Close tabs spawned without user intent.</small>
+            </div>
+            <label class="switch"
+                   for="preventNewTabs">
+              <input type="checkbox"
+                     id="preventNewTabs" />
+              <span aria-hidden="true"></span>
+            </label>
+          </div>
+        </li>
+        <li>
+          <div class="toggle-row">
+            <div>
+              <span class="toggle-title">Prevent new windows</span>
+              <small>Stops forced pop-up windows.</small>
+            </div>
+            <label class="switch"
+                   for="preventNewWindows">
+              <input type="checkbox"
+                     id="preventNewWindows" />
+              <span aria-hidden="true"></span>
+            </label>
+          </div>
+        </li>
+        <li>
+          <div class="toggle-row">
+            <div>
+              <span class="toggle-title">Block window.open()</span>
+              <small>Overrides scripted window spawning.</small>
+            </div>
+            <label class="switch"
+                   for="preventWindowOpen">
+              <input type="checkbox"
+                     id="preventWindowOpen" />
+              <span aria-hidden="true"></span>
+            </label>
+          </div>
+        </li>
+        <li>
+          <div class="toggle-row">
+            <div>
+              <span class="toggle-title">Block redirect attempts</span>
+              <small>Cancels navigation to click-redirect domains.</small>
+            </div>
+            <label class="switch"
+                   for="blockRedirects">
+              <input type="checkbox"
+                     id="blockRedirects" />
+              <span aria-hidden="true"></span>
+            </label>
+          </div>
+        </li>
+        <li>
+          <div class="toggle-row">
+            <div>
+              <span class="toggle-title">Block ad auto-navigation</span>
+              <small>Stops known ad landing URLs.</small>
+            </div>
+            <label class="switch"
+                   for="blockAdNavigation">
+              <input type="checkbox"
+                     id="blockAdNavigation" />
+              <span aria-hidden="true"></span>
+            </label>
+          </div>
+        </li>
+        <li>
+          <div class="toggle-row">
+            <div>
+              <span class="toggle-title">Block iframe redirectors</span>
+              <small>Removes iframes that hijack the top page.</small>
+            </div>
+            <label class="switch"
+                   for="blockIframeRedirects">
+              <input type="checkbox"
+                     id="blockIframeRedirects" />
+              <span aria-hidden="true"></span>
+            </label>
+          </div>
+        </li>
+      </ul>
+    </section>
+    <button id="toggleExtension"
+            class="primary primary--footer">
+      Start
+    </button>
+  </main>
+  <script src="popup.js"
+          type="module"></script>
+</body>
+
+</html>
